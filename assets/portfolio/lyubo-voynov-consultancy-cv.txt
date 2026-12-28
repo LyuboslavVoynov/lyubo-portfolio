@@ -1,0 +1,43 @@
+LYUBO VOYNOV
+Business Analyst | Digital Transformation Consultant | Agile Delivery Manager
+London, UK | https://lyubovoynov.com/
+https://www.linkedin.com/in/lyubo-voynov-9899047b/
+
+PROFILE
+I help public and private sector teams understand operational problems,
+design better services and deliver measurable change. I’m open to independent
+consultancy and Outside IR35 contracts, subject to engagement assessment.
+
+PROFESSIONAL EXPERIENCE
+JustPark | Continuous Improvement and AI Implementation Manager
+My work combines business analysis, customer operations, AI implementation,
+workflow improvement and adoption with frontline and technical teams.
+
+Public-sector programme | External consultancy engagement, 2026
+Six-month engagement supporting a public-sector programme.
+
+Earlier work includes customer experience and operational projects in
+the UK and US. See my LinkedIn profile for further employment history.
+
+SELECTED DELIVERY
+- Built and deployed an operational AI support workflow that handled 2,000+
+  monthly queries autonomously, with 76% observed customer satisfaction.
+- Used SQL and operational analysis to identify an estimated £90,000
+  annualised automation opportunity and develop the business case.
+- Designed and built an internal case-management workflow that removed
+  approximately 10 days from average resolution time.
+
+CAPABILITIES
+Discovery and requirements analysis, process mapping and improvement,
+service design, stakeholder facilitation, agile delivery, Zendesk, advanced
+Excel and SQL, performance analysis, responsible AI and AI governance.
+
+QUALIFICATIONS
+PRINCE2 Practitioner
+Scrum Master Certified
+BA (Hons) Economics & Business Management
+
+PROFESSIONAL DEVELOPMENT
+Government digital delivery, GDS Service Standard, Government Business
+Analysis, AgileDS Foundation exam preparation, service design and BPMN,
+responsible AI governance, and accessibility and digital assurance.

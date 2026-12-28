@@ -1,0 +1,27 @@
+RESPONSIBLE AI GOVERNANCE WITH SERVICENOW
+Lyubo Voynov | Independent simulation for a fictional organisation
+
+Scenario
+An internal assistant summarises service requests for staff. Staff review every
+summary before use and remain responsible for downstream decisions.
+
+Intake and assessment
+Capture owner, intended use, affected groups, data, supplier, success measures
+and out-of-scope uses. Assign an inventory ID and risk tier, then request security
+and privacy evidence, including DPIA screening. Assess representative errors
+and potential bias. Record the ATRS applicability decision and rationale.
+
+Decision workflow
+Intake -> triage -> assurance -> decision -> ongoing review.
+Allow approval with controls, return for evidence or rejection. Record the
+authority, decision date, rationale, scope, approver, conditions, expiry and
+links to evidence. Keep requests blocked pending required sign-offs.
+
+Ongoing assurance
+Monitor material errors, overrides, complaints and incidents. Assign a control
+owner and escalation route. Pause use when an agreed threshold is exceeded.
+Reassess at the review date or after material changes to purpose, data or model.
+
+References
+https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government
+https://www.gov.uk/government/publications/algorithmic-transparency-recording-standard-mandatory-scope-and-exemptions-policy

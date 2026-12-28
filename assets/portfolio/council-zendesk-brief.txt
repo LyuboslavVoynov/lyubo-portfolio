@@ -1,0 +1,28 @@
+LOCAL GOVERNMENT CUSTOMER SERVICE TRANSFORMATION WITH ZENDESK
+Lyubo Voynov | Independent simulation for a fictional council
+
+Discovery
+Review missed bin collection contacts and repeat enquiries. Interview residents,
+contact centre staff and the depot team. Map entry channels, exception handling,
+handoffs and access barriers. Baseline demand and service quality before a pilot.
+
+Service blueprint
+Current journey: resident reports a missed collection, an adviser forwards it to
+the depot, and the resident calls for updates when ownership is unclear.
+Future journey: online and assisted channels create a single tracked case.
+Zendesk routes by area and exception type. The depot owns the next action.
+A status update reaches the resident through their agreed channel.
+
+Zendesk pilot
+Capture case type, area, contact preference and exception reason. Route standard
+cases to the depot and escalate exceptions and failed notifications to an adviser.
+Test the full journey with keyboard users and residents using assisted channels.
+Map that evidence to the relevant Service Standard points before pilot review.
+
+Benefits and measures
+Track repeat contacts per case, first-contact resolution, median resolution time,
+completion by channel and CSAT. Set the baseline and assign a measure owner before
+launch. Review weekly during pilot and compare with the same service scope.
+Illustration only: 400 status contacts out of 1,000 monthly contacts, with a
+quarter removed by better updates, would mean 100 fewer contacts per month.
+These figures are hypothetical. Confirm service quality and access before scaling.

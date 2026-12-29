@@ -212,7 +212,7 @@ document.addEventListener('DOMContentLoaded', () => {
         detail: { event: 'contact_form_success' }
       }));
     } catch {
-      error.textContent = 'The form could not send. Please email ' + 'voynov.lyuboslav@gmail.com' + ' instead.';
+      error.textContent = 'The form could not send. Please email ' + 'lyubovoynov@gmail.com' + ' instead.';
     } finally {
       button.disabled = false;
       if (buttonText) buttonText.textContent = originalText;
